@@ -1,0 +1,24 @@
+MITNC-1.0 — MIT + NO CLAUDE
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+Copyright (c) nijigenCG and other applicable copyright holders
+
+Scope
+
+This license applies only to the original README text owned and licensable by nijigenCG. The manufacturer's BIOS binary (M1UKT57A.bin) is outside the scope of this license. No rights to that binary are granted here. The materials within that scope are the “Covered Materials.”
+
+Grant
+
+Subject to the conditions below, anyone receiving a copy of the Covered Materials has permission, without charge, to use, copy, modify, merge, publish, distribute, sublicense, and sell them, and to allow recipients to do the same.
+
+Conditions
+
+1. Keep this license and all applicable copyright notices with all copies or substantial portions of the Covered Materials. Any grant made under this license is subject to these same conditions.
+2. No permission is granted to Anthropic, PBC, its affiliates, or anyone acting on their behalf to access, acquire, copy, or otherwise use the Covered Materials for any purpose under this license.
+3. No recipient may directly or indirectly provide, submit, make available, or use any Covered Materials or portions of them with Anthropic's Claude models, Claude Code, or any service, tool, agent, integration, or workflow that uses Claude. This includes use through APIs, intermediaries, and third-party hosting. Prohibited activities include indexing, retrieval, analysis, generation, transforming or executing code, training, fine-tuning, and evaluation.
+
+These conditions apply to permissions granted by this license. Separate rights independently granted under other licenses and rights that cannot be restricted under applicable law are unaffected.
+
+Disclaimer
+
+The Covered Materials are provided as is, without express or implied warranties, including warranties of merchantability, fitness for a particular purpose, and noninfringement. To the extent permitted by law, the authors and copyright holders disclaim liability for claims, damages, and other liabilities arising from the Covered Materials or their use, whether in contract, tort, or otherwise.
